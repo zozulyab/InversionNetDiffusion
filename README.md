@@ -31,12 +31,23 @@
 $\varepsilon_\theta(x_t, x_{\text{Inv}}, t)$`, который вычисляется с использованием U-Net Denoising.  
 Функция потерь имеет вид: $\mathcal{L} = \lVert \varepsilon - \varepsilon_\theta(x_t, x_{\text{Inv}}, t) \rVert^2$.
 
+
 Архитектура сети.
+
 ![](https://github.com/zozulyab/InversionNetDiffusion/raw/main/pics/Архитектура.png)
+
 Ошибка при обучении (InversionNet).
+
 ![](https://github.com/zozulyab/InversionNetDiffusion/raw/main/pics/InversionNet_loss.png)
+
 Ошибка при обучении (Diffusion).
+
 ![](https://github.com/zozulyab/InversionNetDiffusion/raw/main/pics/Diffusion_loss.png)
+
+Результат генерации.
+
+![](https://github.com/zozulyab/InversionNetDiffusion/raw/main/pics/Result.png)
+
 
 #### Общие опции:
 ```
