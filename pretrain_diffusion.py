@@ -87,7 +87,7 @@ class TrainDiffusionModule(l.LightningModule):
             alpha_hat = self._alpha_hat(t).view(-1, 1, 1, 1)
             beta = self._beta(t).view(-1, 1, 1, 1)
 
-            x = (1 / alpha.sqrt()) * (x - (1 - alpha.sqrt()) / (1 - alpha_hat) * pred_noise)
+            x = (1 / torch.sqrt(alpha)) * (x - (beta / torch.sqrt(1 - alpha_hat)) * pred_noise)
 
             if t_i > 1:
                 x = x + beta.sqrt() * torch.randn_like(x)

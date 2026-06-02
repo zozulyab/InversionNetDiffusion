@@ -48,6 +48,9 @@ $\varepsilon_\theta(x_t, x_{\text{Inv}}, t)$, который вычисляет�
 
 ![](https://github.com/zozulyab/InversionNetDiffusion/raw/main/pics/Result.png)
 
+Оценка генерации с помощью MDSI [3] и MS-GMSD [4].
+
+![](https://github.com/zozulyab/InversionNetDiffusion/raw/main/pics/Оценка_результатов.png)
 
 #### Общие опции:
 ```
@@ -90,3 +93,7 @@ $\varepsilon_\theta(x_t, x_{\text{Inv}}, t)$, который вычисляет�
 [1] Deng C. et al. OpenFWI: Large-scale multi-structural benchmark datasets for full waveform inversion //Advances in Neural Information Processing Systems. – 2022. – Т. 35. – С. 6007-6020.
 
 [2] Wu Y., Lin Y. InversionNet: An efficient and accurate data-driven full waveform inversion //IEEE Transactions on Computational Imaging. – 2019. – Т. 6. – С. 419-433.
+
+[3] Nafchi H. Z. et al. Mean deviation similarity index: Efficient and  reliable full-reference image quality evaluator //Ieee Access. – 2016. –  Т. 4. – С. 5579-5590.
+
+[4] Zhang B., Sander P. V., Bermak A. Gradient magnitude similarity  deviation on multiple scales for color image quality assessment //2017  IEEE International Conference on Acoustics, Speech and Signal Processing  (ICASSP). – IEEE, 2017. – С. 1253-1257.
