@@ -88,6 +88,9 @@ $\varepsilon_\theta(x_t, x_{\text{Inv}}, t)$, который вычисляет�
 
 ```
 
+Скачать обученные модели возможно по ссылке: https://drive.google.com/file/d/1vo_mWPqmL_PyRstzzgpzoufHR-g8F8Tf/view?usp=sharing
+Скачать сгенерированные 867 разрезов возможно по ссылке: https://drive.google.com/file/d/1QQDA-Rr_4uu0R2gfDCwlrmLbBfOEfjjN/view?usp=sharing
+
 Источники:
 
 [1] Deng C. et al. OpenFWI: Large-scale multi-structural benchmark datasets for full waveform inversion //Advances in Neural Information Processing Systems. – 2022. – Т. 35. – С. 6007-6020.
